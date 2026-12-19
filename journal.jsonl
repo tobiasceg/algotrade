@@ -523,3 +523,4 @@
 {"ts": "2026-12-18T15:00:17+00:00", "event": "entry_run", "date": "2026-12-18", "dry_run": false, "book": "none", "books": [{"book": "long", "status": "idle \u2014 QQQ below 50d MA (risk-off)"}, {"book": "short", "status": "active \u2014 0 names below their 20d low"}], "market": {"benchmark": "QQQ", "close": 667.39, "ma50": 679.53, "above_trend": false}, "macro_events": [], "candidates": [], "veto": [], "placed": [], "rejected": []}
 {"ts": "2026-12-18T19:15:03+00:00", "event": "exit_run", "date": "2026-12-18", "dry_run": false, "actions": ["no open positions"]}
 {"ts": "2026-12-19T15:07:53+00:00", "event": "timing_probe", "date": "2026-12-19", "mode": "entry", "cron": "37 9 * * *", "scheduled_utc": "09:37", "actual_utc": "15:07", "lag_minutes": 330.9}
+{"ts": "2026-12-19T15:35:09+00:00", "event": "timing_probe", "date": "2026-12-19", "mode": "entry", "cron": "37 10 * * *", "scheduled_utc": "10:37", "actual_utc": "15:35", "lag_minutes": 298.2}
