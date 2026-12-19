@@ -524,3 +524,4 @@
 {"ts": "2026-12-18T19:15:03+00:00", "event": "exit_run", "date": "2026-12-18", "dry_run": false, "actions": ["no open positions"]}
 {"ts": "2026-12-19T15:07:53+00:00", "event": "timing_probe", "date": "2026-12-19", "mode": "entry", "cron": "37 9 * * *", "scheduled_utc": "09:37", "actual_utc": "15:07", "lag_minutes": 330.9}
 {"ts": "2026-12-19T15:35:09+00:00", "event": "timing_probe", "date": "2026-12-19", "mode": "entry", "cron": "37 10 * * *", "scheduled_utc": "10:37", "actual_utc": "15:35", "lag_minutes": 298.2}
+{"ts": "2026-12-19T17:48:49+00:00", "event": "timing_probe", "date": "2026-12-19", "mode": "exit", "cron": "37 13 * * *", "scheduled_utc": "13:37", "actual_utc": "17:48", "lag_minutes": 251.8}
