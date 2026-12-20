@@ -529,3 +529,4 @@
 {"ts": "2026-12-20T15:25:14+00:00", "event": "timing_probe", "date": "2026-12-20", "mode": "entry", "cron": "37 9 * * *", "scheduled_utc": "09:37", "actual_utc": "15:25", "lag_minutes": 348.2}
 {"ts": "2026-12-20T15:48:07+00:00", "event": "timing_probe", "date": "2026-12-20", "mode": "entry", "cron": "37 10 * * *", "scheduled_utc": "10:37", "actual_utc": "15:48", "lag_minutes": 311.1}
 {"ts": "2026-12-20T17:54:14+00:00", "event": "timing_probe", "date": "2026-12-20", "mode": "exit", "cron": "37 13 * * *", "scheduled_utc": "13:37", "actual_utc": "17:54", "lag_minutes": 257.2}
+{"ts": "2026-12-20T19:58:36+00:00", "event": "timing_probe", "date": "2026-12-20", "mode": "exit", "cron": "7 16 * * *", "scheduled_utc": "16:07", "actual_utc": "19:58", "lag_minutes": 231.6}
